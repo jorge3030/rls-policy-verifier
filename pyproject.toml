@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rls-policy-verifier"
+version = "1.0.0"
+description = "Zero-dependency PostgreSQL static migration auditor enforcing ENABLE + FORCE ROW LEVEL SECURITY and fail-closed NULLIF tenant policies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Sovereign Micro-Tools" }
+]
+keywords = ["postgresql", "rls", "row-level-security", "multi-tenant", "sql-linter", "security"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Database",
+  "Topic :: Security"
+]
+dependencies = []
+
+[project.scripts]
+rls-policy-verifier = "rls_policy_verifier:main"
+
+[tool.setuptools]
+py-modules = ["rls_policy_verifier"]
